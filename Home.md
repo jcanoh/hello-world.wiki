@@ -1,6 +1,9 @@
-# **# COMPONENTES DE PC - WEB SCRAPING**
+# **# PRÁCTICAS WEB SCRAPING - COMPONENTES DE PC - WEB SCRAPING**
 # ComponentesPC_Scraper
+
 ## Español
+## Miembros del Equipo
+Los miembros del equipo son Javier López Calderón y José M Cano Hernández.
 
 Extrae los precios de diferentes productos relativos a Componentes de PC que se pueden obtener de los siguientes proveedores:
 * 	PC Componentes (https://www.pccomponentes.com/)
@@ -57,10 +60,6 @@ Contiene comentarios de las variables utilizadas.
 Destacamos las 2 siguientes:
 * companyUrl: Lista de páginas sobre las que hacer Web Scraping.
 * category: Lista de categorías asociadas a companyUrl.
-
-
-
-
 
 
 
