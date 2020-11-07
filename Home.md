@@ -1,5 +1,5 @@
-**# COMPONENTES DE PC - WEB SCRAPING**
-# ComponentesPCScraper
+# **# COMPONENTES DE PC - WEB SCRAPING**
+# ComponentesPC_Scraper
 ## Español
 
 Extrae los precios de diferentes productos relativos a Componentes de PC que se pueden obtener de los siguientes proveedores:
@@ -51,6 +51,10 @@ webScrapingPcBox.ipynb
 properties.config
 
 
+Revisa al fichero properties.config donde se explica las distintas variables.
+Destacamos las 2 siguientes:
+* companyUrl: Lista de páginas sobre las que hacer Web Scraping.
+* category: Lista de categorías asociadas a companyUrl.
 
 
 
