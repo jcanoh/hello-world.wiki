@@ -2,10 +2,10 @@
 # ComponentesPC_Scraper
 
 ## Español
-## Miembros del Equipo
-Los miembros del equipo son Javier López Calderón y José M Cano Hernández.
 
-Extrae los precios de diferentes productos relativos a Componentes de PC que se pueden obtener de los siguientes proveedores:
+## Descripción
+Este proyecto corresponde a la Práctica 1 de WEB SCRAPING de la asignatura "_Tipología y ciclo de vida de los datos_" del máster de "_Ciencia de datos_" de la Universitat Oberta de Catalunya (UOC). 
+Aplica técnicas de WEB SCRAPING en Python para generar un dataSet (en formato csv) como resultado de extraer productos relativos a Componentes de PC que se pueden obtener de los siguientes proveedores:
 * 	PC Componentes (https://www.pccomponentes.com/)
 * 	PC Box (https://www.pcbox.com/)
 
@@ -19,6 +19,11 @@ Las categorías que se consideran son:
 * 	Tarjetas de sonido
 * 	Fuentes de alimentación
 
+
+## Miembros del Equipo
+Los miembros del equipo son Javier López Calderón y José M Cano Hernández.
+
+## Carpetas - Contenido
 A nivel de carpetas, destacamos:
 * 	dataSet contiene los ficheros csv que se han generado con la ejecución del Scraping.
 * 	PDF contiene un documento con la descipción del proyecto.
