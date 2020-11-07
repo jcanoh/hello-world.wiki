@@ -28,8 +28,9 @@ pip3 install requests
 pip3 install beautifulsoup
 
 ```
-
+------------------------------------------------------------------------------------------------
 Fichero Fuente: El proceso de Scraping de los dos Web Sites mencionados consta de los siguientes archivos que se ejecutan de forma separada:
+
 Para PC COMPONENTES:
 
 
