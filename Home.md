@@ -1,0 +1,62 @@
+**# COMPONENTES DE PC - WEB SCRAPING**
+# ComponentesPCScraper
+## Español
+
+Extrae los precios de diferentes productos relativos a Componentes de PC que se pueden obtener de los siguientes proveedores:
+* 	PC Componentes (https://www.pccomponentes.com/)
+* 	PC Box (https://www.pcbox.com/)
+
+Las categorías que se consideran son:
+* 	Placas Base.
+* 	Procesadores
+* 	Memorias RAM
+* 	Discos (duros y SSD)
+* 	Torres (Cajas)
+* 	Tarjetas gráficas
+* 	Tarjetas de sonido
+* 	Fuentes de alimentación
+
+A nivel de carpetas, destacamos:
+* 	dataSet contiene los ficheros csv que se han generado con la ejecución del Scraping.
+* 	PDF contiene un documento con la descipción del proyecto.
+* 	src-Python contiene los ficheros fuente en Python.
+* 	src-Notebook contiene los ficheros en Python Note book para ser ejecutado con la herramienta Anaconda.
+
+Para ejecutar el script es necesario instalar la siguientes módulos:
+```
+pip3 install requests 
+pip3 install beautifulsoup
+
+```
+
+Fichero Fuente: El proceso de Scraping de los dos Web Sites mencionados consta de los siguientes archivos que se ejecutan de forma separada:
+Para PC COMPONENTES:
+
+
+
+
+------------------------------------------------------------------------------------------------
+
+Para PC BOX - En src-Python:
+webScrapingPcBox.py
+properties.config
+
+El script se debe ejecutar de la siguiente manera:
+```
+python webScrapingPcBox.py
+```
+
+Para PC BOX - En src-Notebook:
+webScrapingPcBox.ipynb
+properties.config
+
+
+
+
+
+
+
+
+
+## English
+
