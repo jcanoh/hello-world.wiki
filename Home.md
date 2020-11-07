@@ -51,7 +51,8 @@ webScrapingPcBox.ipynb
 properties.config
 
 
-Revisa al fichero properties.config donde se explica las distintas variables.
+Respecto al fichero properties.config, solo aplica para PC BOX. 
+Contiene comentarios de las variables utilizadas.
 Destacamos las 2 siguientes:
 * companyUrl: Lista de páginas sobre las que hacer Web Scraping.
 * category: Lista de categorías asociadas a companyUrl.
